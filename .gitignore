@@ -41,3 +41,5 @@ build/
 # Optional: MongoDB dump files
 dump/
 config.bat
+.env
+.env.*
